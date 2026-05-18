@@ -1,0 +1,10 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(Get-ChildItem -Path \"c:\\\\Proyectos\\\\SocketApp\\\\Soc_Comunicaciones\\\\SocketCommunication\" -Recurse)",
+      "Bash(Select-Object FullName, PSIsContainer)",
+      "Bash(Sort-Object FullName)",
+      "Bash(dotnet build *)"
+    ]
+  }
+}
